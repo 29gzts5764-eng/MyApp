@@ -6,7 +6,7 @@ gem "rails", "~> 8.0.0"
 gem "propshaft"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3"
-gem "carrierwave", "~> 2.2.2"
+gem "carrierwave", "~> 3.1.2"
 gem "mimemagic", "0.3.10"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
